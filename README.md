@@ -33,8 +33,11 @@ Ref video → audio/SRT ထုတ် → script ရေး → AI အသံ (Gemi
 - **Zip ကို Gemini/ChatGPT chat ထဲ တိုက်ရိုက် မထည့်ပါနဲ့** — chat က zip ဖွင့်မဖတ်နိုင်ပါဘူး။
   အရင် extract လုပ်ပြီး `SKILL.md` ဖိုင်ကို သီးသန့် upload လုပ်ပါ၊
   ဒါမှမဟုတ် Antigravity skill folder ထဲ ထည့်ပါ။
-- **Gemini/ChatGPT chat က video render မလုပ်နိုင်ပါဘူး** — plan နဲ့ code ပဲ ရေးပေးနိုင်တယ်။
-  တကယ် render ဖို့ computer ပေါ်က agent (Antigravity / Muse / Codex) လိုပါတယ်။
+- **Gemini ရိုးရိုး free account နဲ့လည်း ရပါတယ်** — Android tablet ကနေ လုပ်တာတောင် ရတယ်။
+  တခုပဲ **"Task" mode ကနေ သွားရတယ်** (Chat mode မဟုတ်ဘူး) —
+  Task mode က file တင်၊ code run၊ MP4 ထုတ်ပေးနိုင်တယ်။
+  SKILL.md ကို သီးသန့် upload လုပ်ပြီး ref video + audio + SRT ပါ တွဲပေးပါ။
+- Computer ပေါ်က agent (Antigravity / Muse / Codex) နဲ့လည်း ရပါတယ်။
 
 ## သုံးနည်း
 
